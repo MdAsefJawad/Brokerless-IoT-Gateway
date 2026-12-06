@@ -1,0 +1,5 @@
+com.example.heart.test.app-core-1.6.1-0 C:\Users\asefj\.gradle\caches\8.9\transforms\4752534e5586c875270bf357fc55aa08\transformed\core-1.6.1\res
+com.example.heart.test.app-androidTest-1 C:\Users\asefj\AndroidStudioProjects\Heart\app\build\generated\res\resValues\androidTest\debug
+com.example.heart.test.app-mergeDebugAndroidTestResources-2 C:\Users\asefj\AndroidStudioProjects\Heart\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.heart.test.app-mergeDebugAndroidTestResources-3 C:\Users\asefj\AndroidStudioProjects\Heart\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.heart.test.app-merged_res-4 C:\Users\asefj\AndroidStudioProjects\Heart\app\build\intermediates\merged_res\debugAndroidTest

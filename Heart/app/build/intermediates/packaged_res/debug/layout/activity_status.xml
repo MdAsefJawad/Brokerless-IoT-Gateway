@@ -1,0 +1,54 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#E3F2FD">
+
+    <!-- Add a Large Icon -->
+    <ImageView
+        android:id="@+id/status_icon"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@android:drawable/ic_menu_info_details"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp" />
+
+    <!-- Add a Title -->
+    <TextView
+        android:id="@+id/status_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Status Overview"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_below="@id/status_icon"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:textColor="#000000" />
+
+    <!-- Add a Status Text -->
+    <TextView
+        android:id="@+id/status_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fetching Data..."
+        android:textSize="18sp"
+        android:gravity="center"
+        android:layout_below="@id/status_title"
+        android:layout_marginTop="20dp"
+        android:background="#BBDEFB"
+        android:padding="16dp"
+        android:textColor="#000000" />
+
+    <!-- Add a Footer -->
+    <TextView
+        android:id="@+id/footer_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Powered by Home Monitor"
+        android:textSize="14sp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="10dp"
+        android:textColor="#757575" />
+</RelativeLayout>
