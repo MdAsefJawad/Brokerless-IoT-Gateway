@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.heart.ExampleUnitTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2024-11-22T04:47:03" hostname="ASEF_YOGA_7I" time="0.011">
+  <properties/>
+  <testcase name="addition_isCorrect" classname="com.example.heart.ExampleUnitTest" time="0.011"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
