@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "365101752922",
+    "firebase_url": "https://homemonitorpico-default-rtdb.firebaseio.com",
+    "project_id": "homemonitorpico",
+    "storage_bucket": "homemonitorpico.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:365101752922:android:3b4a6604e32fbfc0eb2e63",
+        "android_client_info": {
+          "package_name": "com.example.heart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-nmVT7wQoA3j8FI71QNRMr1ew4CuYCU4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
