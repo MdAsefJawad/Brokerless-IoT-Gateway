@@ -1,0 +1,317 @@
+C:\Users\asefj\AndroidStudioProjects\Heart\app\build.gradle.kts:52: Warning: A newer version of androidx.core:core-ktx than 1.12.0 is available: 1.15.0 [GradleDependency]
+    implementation("androidx.core:core-ktx:1.12.0")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\build.gradle.kts:54: Warning: A newer version of androidx.appcompat:appcompat than 1.6.1 is available: 1.7.0 [GradleDependency]
+    implementation("androidx.appcompat:appcompat:1.6.1")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\gradle\libs.versions.toml:3: Warning: A newer version of androidx.appcompat:appcompat than 1.6.1 is available: 1.7.0 [GradleDependency]
+appcompatVersion = "1.6.1"
+                   ~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\xml\network_security_config.xml:3: Warning: Insecure Base Configuration [InsecureBaseConfiguration]
+    <base-config cleartextTrafficPermitted="true">
+                                            ~~~~
+
+   Explanation for issues of type "InsecureBaseConfiguration":
+   Permitting cleartext traffic could allow eavesdroppers to intercept data
+   sent by your app, which impacts the privacy of your users. Consider only
+   allowing encrypted traffic by setting the cleartextTrafficPermitted tag to
+   "false".
+
+   https://goo.gle/InsecureBaseConfiguration
+   https://developer.android.com/preview/features/security-config.html
+
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\values-v23: Warning: This folder configuration (v23) is unnecessary; minSdkVersion is 23. Merge all the resources in this folder into values. [ObsoleteSdkInt]
+
+   Explanation for issues of type "ObsoleteSdkInt":
+   This check flags version checks that are not necessary, because the
+   minSdkVersion (or surrounding known API level) is already at least as high
+   as the version checked for.
+
+   Similarly, it also looks for resources in -vNN folders, such as values-v14
+   where the version qualifier is less than or equal to the minSdkVersion,
+   where the contents should be merged into the best folder.
+
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\layout\activity_main.xml:5: Warning: Possible overdraw: Root element paints background #F3E5F5 with a theme that also paints a background (inferred theme is @style/Theme.Heart) [Overdraw]
+    android:background="#F3E5F5">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\layout\activity_second.xml:6: Warning: Possible overdraw: Root element paints background #E8F5E9 with a theme that also paints a background (inferred theme is @style/Theme.Heart) [Overdraw]
+    android:background="#E8F5E9">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\layout\activity_status.xml:5: Warning: Possible overdraw: Root element paints background #E3F2FD with a theme that also paints a background (inferred theme is @style/Theme.Heart) [Overdraw]
+    android:background="#E3F2FD">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "Overdraw":
+   If you set a background drawable on a root view, then you should use a
+   custom theme where the theme background is null. Otherwise, the theme
+   background will be painted first, only to have your custom background
+   completely cover it; this is called "overdraw".
+
+   NOTE: This detector relies on figuring out which layouts are associated
+   with which activities based on scanning the Java code, and it's currently
+   doing that using an inexact pattern matching algorithm. Therefore, it can
+   incorrectly conclude which activity the layout is associated with and then
+   wrongly complain that a background-theme is hidden.
+
+   If you want your custom background on multiple pages, then you should
+   consider making a custom theme with your custom background and just using
+   that theme instead of a root element background.
+
+   Of course it's possible that your custom drawable is translucent and you
+   want it to be mixed with the background. However, you will get better
+   performance if you pre-mix the background with your drawable and use that
+   resulting image or color as a custom theme background instead.
+
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\xml\backup_rules.xml:8: Warning: The resource R.xml.backup_rules appears to be unused [UnusedResources]
+<full-backup-content>
+^
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\drawable\button_background.xml:1: Warning: The resource R.drawable.button_background appears to be unused [UnusedResources]
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+^
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\values\colors.xml:3: Warning: The resource R.color.black appears to be unused [UnusedResources]
+    <color name="black">#FF000000</color>
+           ~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\values\colors.xml:4: Warning: The resource R.color.white appears to be unused [UnusedResources]
+    <color name="white">#FFFFFFFF</color>
+           ~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\xml\data_extraction_rules.xml:6: Warning: The resource R.xml.data_extraction_rules appears to be unused [UnusedResources]
+<data-extraction-rules>
+^
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\values\dimens.xml:2: Warning: The resource R.dimen.fab_margin appears to be unused [UnusedResources]
+    <dimen name="fab_margin">16dp</dimen>
+           ~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\drawable\gradient_background.xml:1: Warning: The resource R.drawable.gradient_background appears to be unused [UnusedResources]
+<gradient xmlns:android="http://schemas.android.com/apk/res/android"
+^
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\mipmap-anydpi-v26\ic_launcher.xml:2: Warning: The resource R.mipmap.ic_launcher appears to be unused [UnusedResources]
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+^
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\navigation\nav_graph.xml:2: Warning: The resource R.navigation.nav_graph appears to be unused [UnusedResources]
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+^
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\xml\network_security_config.xml:2: Warning: The resource R.xml.network_security_config appears to be unused [UnusedResources]
+<network-security-config>
+^
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\values\strings.xml:4: Warning: The resource R.string.first_fragment_label appears to be unused [UnusedResources]
+    <string name="first_fragment_label">First Fragment</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\values\strings.xml:5: Warning: The resource R.string.second_fragment_label appears to be unused [UnusedResources]
+    <string name="second_fragment_label">Second Fragment</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\values\strings.xml:6: Warning: The resource R.string.next appears to be unused [UnusedResources]
+    <string name="next">Next</string>
+            ~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\values\strings.xml:7: Warning: The resource R.string.previous appears to be unused [UnusedResources]
+    <string name="previous">Previous</string>
+            ~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\values\strings.xml:9: Warning: The resource R.string.lorem_ipsum appears to be unused [UnusedResources]
+    <string name="lorem_ipsum">
+            ~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UnusedResources":
+   Unused resources make applications larger and slow down builds.
+
+
+   The unused resource check can ignore tests. If you want to include
+   resources that are only referenced from tests, consider packaging them in a
+   test source set instead.
+
+   You can include test sources in the unused resource check by setting the
+   system property lint.unused-resources.include-tests =true, and to exclude
+   them (usually for performance reasons), use
+   lint.unused-resources.exclude-tests =true.
+   ,
+
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\AndroidManifest.xml:7: Warning: Should explicitly set android:icon, there is no default [MissingApplicationIcon]
+    <application
+     ~~~~~~~~~~~
+
+   Explanation for issues of type "MissingApplicationIcon":
+   You should set an icon for the application as whole because there is no
+   default. This attribute must be set as a reference to a drawable resource
+   containing the image (for example @drawable/icon).
+
+   https://developer.android.com/studio/publish/preparing#publishing-configure
+
+C:\Users\asefj\AndroidStudioProjects\Heart\app\build.gradle.kts:52: Warning: Use version catalog instead (androidx.core:core-ktx is already available as core-ktx, but using version 1.15.0 instead) [UseTomlInstead]
+    implementation("androidx.core:core-ktx:1.12.0")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\build.gradle.kts:54: Warning: Use the existing version catalog reference (libs.appcompat.v161) instead [UseTomlInstead]
+    implementation("androidx.appcompat:appcompat:1.6.1")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UseTomlInstead":
+   If your project is using a libs.versions.toml file, you should place all
+   Gradle dependencies in the TOML file. This lint check looks for version
+   declarations outside of the TOML file and suggests moving them (and in the
+   IDE, provides a quickfix to performing the operation automatically).
+
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\layout\activity_status.xml:8: Warning: Missing contentDescription attribute on image [ContentDescription]
+    <ImageView
+     ~~~~~~~~~
+
+   Explanation for issues of type "ContentDescription":
+   Non-textual widgets like ImageViews and ImageButtons should use the
+   contentDescription attribute to specify a textual description of the widget
+   such that screen readers and other accessibility tools can adequately
+   describe the user interface.
+
+   Note that elements in application screens that are purely decorative and do
+   not provide any content or enable a user action should not have
+   accessibility content descriptions. In this case, set their descriptions to
+   @null. If your app's minSdkVersion is 16 or higher, you can instead set
+   these graphical elements' android:importantForAccessibility attributes to
+   no.
+
+   Note that for text fields, you should not set both the hint and the
+   contentDescription attributes since the hint will never be shown. Just set
+   the hint.
+
+   https://developer.android.com/guide/topics/ui/accessibility/apps#special-cases
+
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\java\com\example\heart\HumidityActivity.java:24: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            humidityStatusTextView.setText("Critical: High Humidity (" + humidity + "%)");
+                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\java\com\example\heart\HumidityActivity.java:24: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            humidityStatusTextView.setText("Critical: High Humidity (" + humidity + "%)");
+                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\java\com\example\heart\HumidityActivity.java:28: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            humidityStatusTextView.setText("Warning: Low Humidity (" + humidity + "%)");
+                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\java\com\example\heart\HumidityActivity.java:28: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            humidityStatusTextView.setText("Warning: Low Humidity (" + humidity + "%)");
+                                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\java\com\example\heart\HumidityActivity.java:32: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            humidityStatusTextView.setText("Humidity is Normal (" + humidity + "%)");
+                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\java\com\example\heart\HumidityActivity.java:32: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            humidityStatusTextView.setText("Humidity is Normal (" + humidity + "%)");
+                                           ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\java\com\example\heart\SecurityActivity.java:24: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            securityStatusTextView.setText("Warning: " + doorStatus);
+                                           ~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\java\com\example\heart\SecurityActivity.java:24: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            securityStatusTextView.setText("Warning: " + doorStatus);
+                                           ~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\java\com\example\heart\SecurityActivity.java:28: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            securityStatusTextView.setText("Secure: " + doorStatus);
+                                           ~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\java\com\example\heart\SecurityActivity.java:28: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            securityStatusTextView.setText("Secure: " + doorStatus);
+                                           ~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\java\com\example\heart\TemperatureActivity.java:24: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            temperatureStatusTextView.setText("Critical: High Temperature (" + temperature + "°C)");
+                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\java\com\example\heart\TemperatureActivity.java:24: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            temperatureStatusTextView.setText("Critical: High Temperature (" + temperature + "°C)");
+                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\java\com\example\heart\TemperatureActivity.java:28: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            temperatureStatusTextView.setText("Warning: Low Temperature (" + temperature + "°C)");
+                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\java\com\example\heart\TemperatureActivity.java:28: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            temperatureStatusTextView.setText("Warning: Low Temperature (" + temperature + "°C)");
+                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\java\com\example\heart\TemperatureActivity.java:32: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            temperatureStatusTextView.setText("Temperature is Normal (" + temperature + "°C)");
+                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\java\com\example\heart\TemperatureActivity.java:32: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            temperatureStatusTextView.setText("Temperature is Normal (" + temperature + "°C)");
+                                              ~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\java\com\example\heart\WaterStatusActivity.java:69: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            waterStatusTextView.setText("Critical: Water Level is " + waterLevel + "%");
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\java\com\example\heart\WaterStatusActivity.java:69: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            waterStatusTextView.setText("Critical: Water Level is " + waterLevel + "%");
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\java\com\example\heart\WaterStatusActivity.java:73: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            waterStatusTextView.setText("Warning: Water Level is critically low (" + waterLevel + "%)");
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\java\com\example\heart\WaterStatusActivity.java:73: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            waterStatusTextView.setText("Warning: Water Level is critically low (" + waterLevel + "%)");
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\java\com\example\heart\WaterStatusActivity.java:77: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            waterStatusTextView.setText("Water Level is Normal (" + waterLevel + "%)");
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\java\com\example\heart\WaterStatusActivity.java:77: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            waterStatusTextView.setText("Water Level is Normal (" + waterLevel + "%)");
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\java\com\example\heart\WaterStatusActivity.java:81: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            waterStatusTextView.setText("Water Level: " + waterLevel + "%");
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\java\com\example\heart\WaterStatusActivity.java:81: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            waterStatusTextView.setText("Water Level: " + waterLevel + "%");
+                                        ~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "SetTextI18n":
+   When calling TextView#setText
+   * Never call Number#toString() to format numbers; it will not handle
+   fraction separators and locale-specific digits properly. Consider using
+   String#format with proper format specifications (%d or %f) instead.
+   * Do not pass a string literal (e.g. "Hello") to display text. Hardcoded
+   text can not be properly translated to other languages. Consider using
+   Android resource strings instead.
+   * Do not build messages by concatenating text chunks. Such messages can not
+   be properly translated.
+
+   https://developer.android.com/guide/topics/resources/localization.html
+
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\layout\activity_main.xml:12: Warning: Hardcoded string "Welcome to Home Monitor", should use @string resource [HardcodedText]
+        android:text="Welcome to Home Monitor"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\layout\activity_main.xml:24: Warning: Hardcoded string "Monitor My Home", should use @string resource [HardcodedText]
+        android:text="Monitor My Home"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\layout\activity_main.xml:47: Warning: Hardcoded string "Powered by Home Monitor", should use @string resource [HardcodedText]
+        android:text="Powered by Home Monitor"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\layout\activity_second.xml:13: Warning: Hardcoded string "Select an Option", should use @string resource [HardcodedText]
+        android:text="Select an Option"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\layout\activity_second.xml:26: Warning: Hardcoded string "Check Water Status", should use @string resource [HardcodedText]
+        android:text="Check Water Status"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\layout\activity_second.xml:38: Warning: Hardcoded string "Check Security Status", should use @string resource [HardcodedText]
+        android:text="Check Security Status"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\layout\activity_second.xml:50: Warning: Hardcoded string "Check Temperature Status", should use @string resource [HardcodedText]
+        android:text="Check Temperature Status"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\layout\activity_second.xml:62: Warning: Hardcoded string "Check Humidity Status", should use @string resource [HardcodedText]
+        android:text="Check Humidity Status"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\layout\activity_second.xml:74: Warning: Hardcoded string "Powered by Home Monitor", should use @string resource [HardcodedText]
+        android:text="Powered by Home Monitor"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\layout\activity_status.xml:21: Warning: Hardcoded string "Status Overview", should use @string resource [HardcodedText]
+        android:text="Status Overview"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\layout\activity_status.xml:34: Warning: Hardcoded string "Fetching Data...", should use @string resource [HardcodedText]
+        android:text="Fetching Data..."
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\asefj\AndroidStudioProjects\Heart\app\src\main\res\layout\activity_status.xml:48: Warning: Hardcoded string "Powered by Home Monitor", should use @string resource [HardcodedText]
+        android:text="Powered by Home Monitor"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "HardcodedText":
+   Hardcoding text attributes directly in layout files is bad for several
+   reasons:
+
+   * When creating configuration variations (for example for landscape or
+   portrait) you have to repeat the actual text (and keep it up to date when
+   making changes)
+
+   * The application cannot be translated to other languages by just adding
+   new translations for existing string resources.
+
+   There are quickfixes to automatically extract this hardcoded string into a
+   resource lookup.
+
+0 errors, 63 warnings

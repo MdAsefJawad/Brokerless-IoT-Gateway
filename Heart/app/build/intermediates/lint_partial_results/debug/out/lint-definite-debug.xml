@@ -1,0 +1,751 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.1.4" type="incidents">
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Welcome to Home Monitor&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="12"
+            column="9"
+            startOffset="400"
+            endLine="12"
+            endColumn="47"
+            endOffset="438"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Monitor My Home&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="24"
+            column="9"
+            startOffset="809"
+            endLine="24"
+            endColumn="39"
+            endOffset="839"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Powered by Home Monitor&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="47"
+            column="9"
+            startOffset="1568"
+            endLine="47"
+            endColumn="47"
+            endOffset="1606"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Select an Option&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_second.xml"
+            line="13"
+            column="9"
+            startOffset="429"
+            endLine="13"
+            endColumn="40"
+            endOffset="460"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Check Water Status&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_second.xml"
+            line="26"
+            column="9"
+            startOffset="876"
+            endLine="26"
+            endColumn="42"
+            endOffset="909"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Check Security Status&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_second.xml"
+            line="38"
+            column="9"
+            startOffset="1318"
+            endLine="38"
+            endColumn="45"
+            endOffset="1354"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Check Temperature Status&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_second.xml"
+            line="50"
+            column="9"
+            startOffset="1771"
+            endLine="50"
+            endColumn="48"
+            endOffset="1810"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Check Humidity Status&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_second.xml"
+            line="62"
+            column="9"
+            startOffset="2227"
+            endLine="62"
+            endColumn="45"
+            endOffset="2263"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Powered by Home Monitor&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_second.xml"
+            line="74"
+            column="9"
+            startOffset="2654"
+            endLine="74"
+            endColumn="47"
+            endOffset="2692"/>
+    </incident>
+
+    <incident
+        id="ContentDescription"
+        severity="warning"
+        message="Missing `contentDescription` attribute on image">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set contentDescription"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="contentDescription"
+                value="TODO"
+                dot="4"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAccessibility=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAccessibility"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_status.xml"
+            line="8"
+            column="6"
+            startOffset="260"
+            endLine="8"
+            endColumn="15"
+            endOffset="269"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Status Overview&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_status.xml"
+            line="21"
+            column="9"
+            startOffset="721"
+            endLine="21"
+            endColumn="39"
+            endOffset="751"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Fetching Data...&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_status.xml"
+            line="34"
+            column="9"
+            startOffset="1184"
+            endLine="34"
+            endColumn="40"
+            endOffset="1215"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Powered by Home Monitor&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_status.xml"
+            line="48"
+            column="9"
+            startOffset="1666"
+            endLine="48"
+            endColumn="47"
+            endOffset="1704"/>
+    </incident>
+
+    <incident
+        id="ObsoleteSdkInt"
+        severity="warning"
+        message="This folder configuration (`v23`) is unnecessary; `minSdkVersion` is 23. Merge all the resources in this folder into `values`.">
+        <fix-data file="${:app*debug*sourceProvider*0*resDir*0}/values-v23" folderName="values" requiresApi="23"/>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/values-v23"/>
+    </incident>
+
+    <incident
+        id="InsecureBaseConfiguration"
+        severity="warning"
+        message="Insecure Base Configuration">
+        <fix-replace
+            description="Replace with false"
+            replacement="false">
+            <range
+                file="${:app*debug*sourceProvider*0*resDir*0}/xml/network_security_config.xml"
+                startOffset="111"
+                endOffset="115"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/xml/network_security_config.xml"
+            line="3"
+            column="45"
+            startOffset="111"
+            endLine="3"
+            endColumn="49"
+            endOffset="115"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/heart/HumidityActivity.java"
+            line="24"
+            column="44"
+            startOffset="731"
+            endLine="24"
+            endColumn="89"
+            endOffset="776"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/heart/HumidityActivity.java"
+            line="24"
+            column="44"
+            startOffset="731"
+            endLine="24"
+            endColumn="71"
+            endOffset="758"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/heart/HumidityActivity.java"
+            line="28"
+            column="44"
+            startOffset="986"
+            endLine="28"
+            endColumn="87"
+            endOffset="1029"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/heart/HumidityActivity.java"
+            line="28"
+            column="44"
+            startOffset="986"
+            endLine="28"
+            endColumn="69"
+            endOffset="1011"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/heart/HumidityActivity.java"
+            line="32"
+            column="44"
+            startOffset="1223"
+            endLine="32"
+            endColumn="84"
+            endOffset="1263"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/heart/HumidityActivity.java"
+            line="32"
+            column="44"
+            startOffset="1223"
+            endLine="32"
+            endColumn="66"
+            endOffset="1245"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/heart/SecurityActivity.java"
+            line="24"
+            column="44"
+            startOffset="770"
+            endLine="24"
+            endColumn="68"
+            endOffset="794"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/heart/SecurityActivity.java"
+            line="24"
+            column="44"
+            startOffset="770"
+            endLine="24"
+            endColumn="55"
+            endOffset="781"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/heart/SecurityActivity.java"
+            line="28"
+            column="44"
+            startOffset="985"
+            endLine="28"
+            endColumn="67"
+            endOffset="1008"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/heart/SecurityActivity.java"
+            line="28"
+            column="44"
+            startOffset="985"
+            endLine="28"
+            endColumn="54"
+            endOffset="995"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/heart/TemperatureActivity.java"
+            line="24"
+            column="47"
+            startOffset="752"
+            endLine="24"
+            endColumn="99"
+            endOffset="804"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/heart/TemperatureActivity.java"
+            line="24"
+            column="47"
+            startOffset="752"
+            endLine="24"
+            endColumn="77"
+            endOffset="782"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/heart/TemperatureActivity.java"
+            line="28"
+            column="47"
+            startOffset="1026"
+            endLine="28"
+            endColumn="97"
+            endOffset="1076"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/heart/TemperatureActivity.java"
+            line="28"
+            column="47"
+            startOffset="1026"
+            endLine="28"
+            endColumn="75"
+            endOffset="1054"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/heart/TemperatureActivity.java"
+            line="32"
+            column="47"
+            startOffset="1277"
+            endLine="32"
+            endColumn="94"
+            endOffset="1324"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/heart/TemperatureActivity.java"
+            line="32"
+            column="47"
+            startOffset="1277"
+            endLine="32"
+            endColumn="72"
+            endOffset="1302"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/heart/WaterStatusActivity.java"
+            line="69"
+            column="41"
+            startOffset="2700"
+            endLine="69"
+            endColumn="87"
+            endOffset="2746"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/heart/WaterStatusActivity.java"
+            line="69"
+            column="41"
+            startOffset="2700"
+            endLine="69"
+            endColumn="68"
+            endOffset="2727"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/heart/WaterStatusActivity.java"
+            line="73"
+            column="41"
+            startOffset="2950"
+            endLine="73"
+            endColumn="103"
+            endOffset="3012"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/heart/WaterStatusActivity.java"
+            line="73"
+            column="41"
+            startOffset="2950"
+            endLine="73"
+            endColumn="83"
+            endOffset="2992"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/heart/WaterStatusActivity.java"
+            line="77"
+            column="41"
+            startOffset="3239"
+            endLine="77"
+            endColumn="86"
+            endOffset="3284"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/heart/WaterStatusActivity.java"
+            line="77"
+            column="41"
+            startOffset="3239"
+            endLine="77"
+            endColumn="66"
+            endOffset="3264"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/heart/WaterStatusActivity.java"
+            line="81"
+            column="41"
+            startOffset="3468"
+            endLine="81"
+            endColumn="75"
+            endOffset="3502"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/example/heart/WaterStatusActivity.java"
+            line="81"
+            column="41"
+            startOffset="3468"
+            endLine="81"
+            endColumn="56"
+            endOffset="3483"/>
+    </incident>
+
+    <incident
+        id="UseTomlInstead"
+        severity="warning"
+        message="Use version catalog instead (androidx.core:core-ktx is already available as `core-ktx`, but using version 1.15.0 instead)">
+        <fix-alternatives>
+            <fix-composite
+                description="Replace with new library catalog declaration for core-ktx-1_12_0"
+                robot="true"
+                independent="true">
+                <fix-replace
+                    description="Replace with androidx-coreKtx = &quot;1.12.0&quot;..."
+                    robot="true"
+                    independent="true"
+                    oldString="_lint_insert_begin_"
+                    replacement="androidx-coreKtx = &quot;1.12.0&quot;&#xA;">
+                    <range
+                        file="$HOME/AndroidStudioProjects/Heart/gradle/libs.versions.toml"
+                        startOffset="25"
+                        endOffset="25"/>
+                </fix-replace>
+                <fix-replace
+                    description="Replace with core-ktx-1_12_0 = { module = &quot;androidx.core:core-ktx&quot;, version.ref = &quot;androidx-coreKtx&quot; }..."
+                    robot="true"
+                    independent="true"
+                    oldString="_lint_insert_begin_"
+                    replacement="core-ktx-1_12_0 = { module = &quot;androidx.core:core-ktx&quot;, version.ref = &quot;androidx-coreKtx&quot; }&#xA;">
+                    <range
+                        file="$HOME/AndroidStudioProjects/Heart/gradle/libs.versions.toml"
+                        startOffset="510"
+                        endOffset="510"/>
+                </fix-replace>
+                <fix-replace
+                    description="Replace with libs.core.ktx.1_12_0"
+                    robot="true"
+                    independent="true"
+                    replacement="libs.core.ktx.1_12_0">
+                    <range
+                        file="${:app*projectDir}/build.gradle.kts"
+                        startOffset="1340"
+                        endOffset="1371"/>
+                </fix-replace>
+            </fix-composite>
+            <fix-replace
+                description="Replace with existing version catalog reference `core-ktx`"
+                replacement="libs.core.ktx">
+                <range
+                    file="${:app*projectDir}/build.gradle.kts"
+                    startOffset="1340"
+                    endOffset="1371"/>
+            </fix-replace>
+        </fix-alternatives>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="52"
+            column="21"
+            startOffset="1341"
+            endLine="52"
+            endColumn="50"
+            endOffset="1370"/>
+    </incident>
+
+    <incident
+        id="UseTomlInstead"
+        severity="warning"
+        message="Use the existing version catalog reference (`libs.appcompat.v161`) instead">
+        <fix-replace
+            description="Replace with existing version catalog reference `appcompat-v161`"
+            robot="true"
+            independent="true"
+            replacement="libs.appcompat.v161">
+            <range
+                file="${:app*projectDir}/build.gradle.kts"
+                startOffset="1434"
+                endOffset="1470"/>
+        </fix-replace>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="54"
+            column="21"
+            startOffset="1435"
+            endLine="54"
+            endColumn="55"
+            endOffset="1469"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.appcompat:appcompat than 1.6.1 is available: 1.7.0">
+        <fix-replace
+            description="Change to 1.7.0"
+            family="Update versions"
+            oldString="1.6.1"
+            replacement="1.7.0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/Heart/gradle/libs.versions.toml"
+            line="3"
+            column="20"
+            startOffset="44"
+            endLine="3"
+            endColumn="27"
+            endOffset="51"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.core:core-ktx than 1.12.0 is available: 1.15.0">
+        <fix-replace
+            description="Change to 1.15.0"
+            family="Update versions"
+            oldString="1.12.0"
+            replacement="1.15.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="52"
+            column="21"
+            startOffset="1341"
+            endLine="52"
+            endColumn="50"
+            endOffset="1370"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.appcompat:appcompat than 1.6.1 is available: 1.7.0">
+        <fix-replace
+            description="Change to 1.7.0"
+            family="Update versions"
+            oldString="1.6.1"
+            replacement="1.7.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="54"
+            column="21"
+            startOffset="1435"
+            endLine="54"
+            endColumn="55"
+            endOffset="1469"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `#F3E5F5` with a theme that also paints a background (inferred theme is `@style/Theme.Heart`)">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="5"
+            column="5"
+            startOffset="187"
+            endLine="5"
+            endColumn="33"
+            endOffset="215"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `#E8F5E9` with a theme that also paints a background (inferred theme is `@style/Theme.Heart`)">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_second.xml"
+            line="6"
+            column="5"
+            startOffset="220"
+            endLine="6"
+            endColumn="33"
+            endOffset="248"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `#E3F2FD` with a theme that also paints a background (inferred theme is `@style/Theme.Heart`)">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_status.xml"
+            line="5"
+            column="5"
+            startOffset="191"
+            endLine="5"
+            endColumn="33"
+            endOffset="219"/>
+    </incident>
+
+</incidents>

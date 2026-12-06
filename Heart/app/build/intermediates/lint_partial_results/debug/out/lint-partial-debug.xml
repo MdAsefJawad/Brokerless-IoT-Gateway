@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.1.4" type="partial_results">
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.example.heart.SecurityActivity"
+                    boolean="true"/>
+                <entry
+                    name="com.example.heart.TemperatureActivity"
+                    boolean="true"/>
+                <entry
+                    name="com.example.heart.HumidityActivity"
+                    boolean="true"/>
+                <entry
+                    name="com.example.heart.WaterStatusActivity"
+                    boolean="true"/>
+                <entry
+                    name="com.example.heart.MainActivity"
+                    boolean="true"/>
+                <entry
+                    name="com.example.heart.Second_Activity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <location id="R.mipmap.ic_launcher"
+            file="${:app*debug*sourceProvider*0*resDir*0}/mipmap-anydpi-v26/ic_launcher.xml"
+            line="2"
+            column="1"
+            startOffset="39"
+            endLine="6"
+            endColumn="17"
+            endOffset="343"/>
+        <location id="R.string.first_fragment_label"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="4"
+            column="13"
+            startOffset="122"
+            endLine="4"
+            endColumn="40"
+            endOffset="149"/>
+        <location id="R.string.lorem_ipsum"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="9"
+            column="13"
+            startOffset="337"
+            endLine="9"
+            endColumn="31"
+            endOffset="355"/>
+        <location id="R.string.second_fragment_label"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="5"
+            column="13"
+            startOffset="186"
+            endLine="5"
+            endColumn="41"
+            endOffset="214"/>
+        <location id="R.navigation.nav_graph"
+            file="${:app*debug*sourceProvider*0*resDir*0}/navigation/nav_graph.xml"
+            line="2"
+            column="1"
+            startOffset="39"
+            endLine="28"
+            endColumn="14"
+            endOffset="1038"/>
+        <location id="R.string.previous"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="7"
+            column="13"
+            startOffset="290"
+            endLine="7"
+            endColumn="28"
+            endOffset="305"/>
+        <location id="R.xml.network_security_config"
+            file="${:app*debug*sourceProvider*0*resDir*0}/xml/network_security_config.xml"
+            line="2"
+            column="1"
+            startOffset="40"
+            endLine="8"
+            endColumn="27"
+            endOffset="258"/>
+        <location id="R.color.black"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="3"
+            column="12"
+            startOffset="62"
+            endLine="3"
+            endColumn="24"
+            endOffset="74"/>
+        <location id="R.color.white"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="4"
+            column="12"
+            startOffset="104"
+            endLine="4"
+            endColumn="24"
+            endOffset="116"/>
+        <location id="R.drawable.gradient_background"
+            file="${:app*debug*sourceProvider*0*resDir*0}/drawable/gradient_background.xml"
+            line="1"
+            column="1"
+            startOffset="0"
+            endLine="5"
+            endColumn="29"
+            endOffset="188"/>
+        <location id="R.dimen.fab_margin"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/dimens.xml"
+            line="2"
+            column="12"
+            startOffset="23"
+            endLine="2"
+            endColumn="29"
+            endOffset="40"/>
+        <entry
+            name="model"
+            string="attr[isLightTheme(R)],color[black(D),white(D)],dimen[fab_margin(D)],drawable[gradient_background(D),button_background(D),ic_launcher_foreground(U),ic_launcher_background(U),ic_launcher_foreground_1(R)],id[status_title(U),check_water_status_button(U),nav_graph(D),FirstFragment(U),welcome_message(U),footer_text(D),check_security_button(U),check_temperature_button(U),check_humidity_button(U),action_SecondFragment_to_FirstFragment(R),divider(D),action_FirstFragment_to_SecondFragment(R),SecondFragment(U),status_icon(U),monitor_button(U),status_text(U),selection_title(D)],layout[fragment_second(E),activity_second(U),fragment_first(E),activity_main(U),activity_status(U)],mipmap[ic_launcher_round(U),ic_launcher(D)],navigation[nav_graph(D)],string[next(D),previous(D),second_fragment_label(D),app_name(U),first_fragment_label(D),lorem_ipsum(D)],style[Theme_Heart(U),Theme_Material3_DayNight_NoActionBar(R),Base_Theme_Heart(U)],xml[network_security_config(D),data_extraction_rules(D),backup_rules(D)];6^8,1d^d^17,1e^16^9,1f^7^6,20^7^6,21^c^26^1c^15^24^1a,28^2a^0,2a^29;;;"/>
+        <location id="R.string.next"
+            file="${:app*debug*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="6"
+            column="13"
+            startOffset="252"
+            endLine="6"
+            endColumn="24"
+            endOffset="263"/>
+        <location id="R.xml.backup_rules"
+            file="${:app*debug*sourceProvider*0*resDir*0}/xml/backup_rules.xml"
+            line="8"
+            column="1"
+            startOffset="326"
+            endLine="13"
+            endColumn="23"
+            endOffset="478"/>
+        <location id="R.drawable.button_background"
+            file="${:app*debug*sourceProvider*0*resDir*0}/drawable/button_background.xml"
+            line="1"
+            column="1"
+            startOffset="0"
+            endLine="6"
+            endColumn="9"
+            endOffset="245"/>
+        <location id="R.xml.data_extraction_rules"
+            file="${:app*debug*sourceProvider*0*resDir*0}/xml/data_extraction_rules.xml"
+            line="6"
+            column="1"
+            startOffset="221"
+            endLine="19"
+            endColumn="25"
+            endOffset="551"/>
+    </map>
+
+</incidents>
